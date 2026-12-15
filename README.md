@@ -1,2 +1,33 @@
-# labs-seguranca-informacao
-laboratório de cyber
+# 🛡️ Laboratórios Práticos — Segurança da Informação
+
+Bem-vindo ao meu repositório de estudos práticos e documentação técnica em **Segurança da Informação**, **Análise de Vulnerabilidades** e **Hardening**. 
+
+Este espaço reúne relatórios estruturados desenvolvidos em ambientes controlados de laboratório (máquinas virtuais isoladas), com foco na identificação de falhas de configuração, análise de tráfego e aplicação de medidas defensivas.
+
+> ⚠️ **Aviso Legal e Ético:** Todos os testes, enumerações e análises documentados neste repositório foram executados exclusivamente em ambientes próprios e isolados de laboratório local para fins estritamente educacionais e de aprendizado defensivo.
+
+---
+
+## 📂 Índice de Relatórios e Laboratórios
+
+| Laboratório | Protocolo / Alvo | Foco da Análise | Documentação |
+| :--- | :--- | :--- | :--- |
+| **01. Autenticação FTP** | FTP (Porta 21) | Teste de resiliência de credenciais e controle de acesso | [📄 Ver Relatório](./analise-autenticacao-ftp.md) |
+| **02. Enumeração SMB** | SMB (Portas 139/445) | Identificação de compartilhamentos, usuários e permissões | [📄 Ver Relatório](./analise-enumeracao-smb.md) |
+| **03. Aplicação Web** | HTTP / Web | Análise geral de superfície de ataque e vulnerabilidades web | [📄 Ver Relatório](./analise-vulnerabilidade-web.md) |
+| **04. Autenticação Web (DVWA)** | HTTP POST (`login.php`) | Interceptação de tráfego, força bruta e análise de *Content-Length* | [📄 Relatório MD](./analise-autenticacao-web-dvwa.md) • [📑 Evidências PDF](./analise-autenticacao-web-dvwa.pdf) |
+
+---
+
+## 🛠️ Ferramentas e Ambiente Utilizados
+
+* **Sistemas de Laboratório:** Kali Linux (estação de análise) e alvos vulneráveis intencionais (Metasploitable / DVWA) em rede virtual isolada (*Host-Only*).
+* **Análise de Rede e Tráfego:** Nmap, Burp Suite Community Edition (Proxy e Intruder).
+* **Testes de Autenticação e Enumeração:** Medusa, Enum4linux / SMBClient.
+* **Documentação:** Markdown e relatórios técnicos estruturados com recomendações de remediação (*Hardening*).
+
+---
+
+## 🎯 Objetivo Profissional
+
+Consolidar conhecimentos práticos na transição entre **Infraestrutura de TI / Redes** e **Segurança da Informação (Blue Team / SOC / Análise de Vulnerabilidades)**, aplicando uma visão analítica voltada à detecção de riscos e proteção de ambientes corporativos.
