@@ -16,14 +16,15 @@ Este espaço reúne relatórios estruturados desenvolvidos em ambientes controla
 | **02. Enumeração SMB** | SMB (Portas 139/445) | Identificação de compartilhamentos, usuários e permissões | [📄 Ver Relatório](./analise-enumeracao-smb.md) |
 | **03. Aplicação Web** | HTTP / Web | Análise geral de superfície de ataque e vulnerabilidades web | [📄 Ver Relatório](./analise-vulnerabilidade-web.md) |
 | **04. Autenticação Web (DVWA)** | HTTP POST (`login.php`) | Interceptação de tráfego, força bruta e análise de *Content-Length* | [📄 Relatório MD](./analise-autenticacao-web-dvwa.md) • [📑 Evidências PDF](./analise-autenticacao-web-dvwa.pdf) |
+| **05. Desafio CTF (vsftpd 2.3.4)** | FTP (`192.168.56.101`) | Validação de *backdoor* com Metasploit, pós-exploração e captura de flag | [📄 Write-up MD](./writeup-ctf-vsftpd.md) • [📑 Evidências PDF](./writeup-ctf-vsftpd.pdf) |
 
 ---
 
 ## 🛠️ Ferramentas e Ambiente Utilizados
 
-* **Sistemas de Laboratório:** Kali Linux (estação de análise) e alvos vulneráveis intencionais (Metasploitable / DVWA) em rede virtual isolada (*Host-Only*).
+* **Sistemas de Laboratório:** Kali Linux (estação de análise) e alvos vulneráveis intencionais (Metasploitable 2 / DVWA) em rede virtual isolada (*Host-Only*).
 * **Análise de Rede e Tráfego:** Nmap, Burp Suite Community Edition (Proxy e Intruder).
-* **Testes de Autenticação e Enumeração:** Medusa, Enum4linux / SMBClient.
+* **Testes de Autenticação, Enumeração e Exploração:** Metasploit Framework (`msfconsole` / Meterpreter), Medusa, Enum4linux / SMBClient.
 * **Documentação:** Markdown e relatórios técnicos estruturados com recomendações de remediação (*Hardening*).
 
 ---
