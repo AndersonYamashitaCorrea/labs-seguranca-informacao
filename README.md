@@ -2,9 +2,9 @@
 
 Bem-vindo ao meu repositório de estudos práticos e documentação técnica em **Segurança da Informação**, **Análise de Vulnerabilidades** e **Hardening**. 
 
-Este espaço reúne relatórios estruturados desenvolvidos em ambientes controlados de laboratório (máquinas virtuais isoladas), com foco na identificação de falhas de configuração, análise de tráfego e aplicação de medidas defensivas.
+Este espaço reúne relatórios estruturados desenvolvidos em ambientes controlados de laboratório (máquinas virtuais isoladas), demonstrando tanto a mecânica das falhas quanto os controles defensivos necessários para mitigá-las em ambientes corporativos.
 
-> ⚠️ **Aviso Legal e Ético:** Todos os testes, enumerações e análises documentados neste repositório foram executados exclusivamente em ambientes próprios e isolados de laboratório local para fins estritamente educacionais e de aprendizado defensivo.
+> ⚠️ **Aviso Legal e Ético:** Todos os testes, enumerações e simulações documentados neste repositório foram executados exclusivamente em ambientes próprios e isolados de laboratório local (*Host-Only*) para fins estritamente educacionais e de aprendizado defensivo.
 
 ---
 
@@ -17,20 +17,21 @@ Este espaço reúne relatórios estruturados desenvolvidos em ambientes controla
 | **03. Aplicação Web** | HTTP / Web | Análise geral de superfície de ataque e vulnerabilidades web | [📄 Ver Relatório](./analise-vulnerabilidade-web.md) |
 | **04. Autenticação Web (DVWA)** | HTTP POST (`login.php`) | Interceptação de tráfego, força bruta e análise de *Content-Length* | [📄 Relatório MD](./analise-autenticacao-web-dvwa.md) • [📑 Evidências PDF](./analise-autenticacao-web-dvwa.pdf) |
 | **05. Desafio CTF (vsftpd 2.3.4)** | FTP (`192.168.56.101`) | Validação de *backdoor* com Metasploit, pós-exploração e captura de flag | [📄 Write-up MD](./writeup-ctf-vsftpd.md) • [📑 Evidências PDF](./writeup-ctf-vsftpd.pdf) |
-| **06. Resiliência e DoS em RDP (MS12-020)** | RDP (`192.168.56.103:3389`) | Simulação de indisponibilidade crítica (`RDPWD.SYS`) e plano de *Hardening* | [📄 Relatório MD](./analise-resiliencia-dos-rdp.md) • [📑 Evidências PDF](./analise-resiliencia-dos-rdp.pdf) |
-
+| **06. Resiliência e DoS em RDP** | RDP (`192.168.56.103:3389`) | Simulação controlada de falha MS12-020 (`RDPWD.SYS`) e plano de *Hardening* | [📄 Relatório MD](./analise-resiliencia-dos-rdp.md) • [📑 Evidências PDF](./analise-resiliencia-dos-rdp.pdf) |
 
 ---
 
 ## 🛠️ Ferramentas e Ambiente Utilizados
 
-* **Sistemas de Laboratório:** Kali Linux (estação de análise) e alvos vulneráveis intencionais (Metasploitable 2 / DVWA) em rede virtual isolada (*Host-Only*).
-* **Análise de Rede e Tráfego:** Nmap, Burp Suite Community Edition (Proxy e Intruder).
-* **Testes de Autenticação, Enumeração e Exploração:** Metasploit Framework (`msfconsole` / Meterpreter), Medusa, Enum4linux / SMBClient.
-* **Documentação:** Markdown e relatórios técnicos estruturados com recomendações de remediação (*Hardening*).
+* **Sistemas de Laboratório (VirtualBox — Rede Host-Only):**
+  * **Estação de Análise:** Kali Linux
+  * **Alvos de Validação:** Metasploitable 2, DVWA (*Damn Vulnerable Web App*) e Windows XP Professional (serviços legados)
+* **Análise de Rede e Tráfego Web:** Nmap, Burp Suite Community Edition (*Proxy* e *Intruder*)
+* **Validação de Vulnerabilidades e Resiliência:** Metasploit Framework (`msfconsole`, *Meterpreter* e módulos auxiliares de DoS/RDP como `ms12_020_maxchannelids`), Medusa, Enum4linux / SMBClient
+* **Documentação Técnica:** Markdown e relatórios estruturados em PDF com evidências visuais e planos de remediação (*Hardening*)
 
 ---
 
 ## 🎯 Objetivo Profissional
 
-Consolidar conhecimentos práticos na transição entre **Infraestrutura de TI / Redes** e **Segurança da Informação (Blue Team / SOC / Análise de Vulnerabilidades)**, aplicando uma visão analítica voltada à detecção de riscos e proteção de ambientes corporativos.
+Consolidar conhecimentos práticos na integração entre **Infraestrutura de TI / Redes** e **Segurança da Informação (Blue Team / Purple Team / SOC)**, aplicando uma visão analítica voltada à detecção de riscos, proteção de serviços críticos e fortalecimento de ambientes corporativos.
