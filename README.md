@@ -17,6 +17,8 @@ Este espaço reúne relatórios estruturados desenvolvidos em ambientes controla
 | **03. Aplicação Web** | HTTP / Web | Análise geral de superfície de ataque e vulnerabilidades web | [📄 Ver Relatório](./analise-vulnerabilidade-web.md) |
 | **04. Autenticação Web (DVWA)** | HTTP POST (`login.php`) | Interceptação de tráfego, força bruta e análise de *Content-Length* | [📄 Relatório MD](./analise-autenticacao-web-dvwa.md) • [📑 Evidências PDF](./analise-autenticacao-web-dvwa.pdf) |
 | **05. Desafio CTF (vsftpd 2.3.4)** | FTP (`192.168.56.101`) | Validação de *backdoor* com Metasploit, pós-exploração e captura de flag | [📄 Write-up MD](./writeup-ctf-vsftpd.md) • [📑 Evidências PDF](./writeup-ctf-vsftpd.pdf) |
+| **06. Resiliência e DoS em RDP (MS12-020)** | RDP (`192.168.56.103:3389`) | Simulação de indisponibilidade crítica (`RDPWD.SYS`) e plano de *Hardening* | [📄 Relatório MD](./analise-resiliencia-dos-rdp.md) • [📑 Evidências PDF](./analise-resiliencia-dos-rdp.pdf) |
+
 
 ---
 
