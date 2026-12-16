@@ -19,6 +19,7 @@ Este espaço reúne relatórios estruturados desenvolvidos em ambientes controla
 | **05. Desafio CTF (vsftpd 2.3.4)** | FTP (`192.168.56.101`) | Validação de *backdoor* com Metasploit, pós-exploração e captura de flag | [📄 Write-up MD](./writeup-ctf-vsftpd.md) • [📑 Evidências PDF](./writeup-ctf-vsftpd.pdf) |
 | **06. Resiliência e DoS em RDP** | RDP (`192.168.56.103:3389`) | Simulação controlada de falha MS12-020 (`RDPWD.SYS`) e plano de *Hardening* | [📄 Relatório MD](./analise-resiliencia-dos-rdp.md) • [📑 Evidências PDF](./analise-resiliencia-dos-rdp.pdf) |
 | **07. Auditoria de Autenticação SSH** | SSH (`192.168.56.101:22`) | Validação de credenciais (`T1021.004`), sessões remotas e *Hardening* OpenSSH | [📄 Relatório MD](./analise-autenticacao-ssh.md) • [📑 Evidências PDF](./analise-autenticacao-ssh.pdf) |
+| **08. Segurança de Endpoint e Conexão Reversa** | HTTP / TCP (`192.168.56.104:4444`) | Entrega de executável, análise de UAC (*MotW*) e controles *AppLocker / EDR* | [📄 Relatório MD](./analise-conexao-reversa-endpoint.md) • [📑 Evidências PDF](./analise-conexao-reversa-endpoint.pdf) |
 
 ---
 
@@ -26,9 +27,9 @@ Este espaço reúne relatórios estruturados desenvolvidos em ambientes controla
 
 * **Sistemas de Laboratório (VirtualBox — Rede Host-Only):**
   * **Estação de Análise:** Kali Linux (`192.168.56.102`)
-  * **Alvos de Validação:** Metasploitable 2 (`192.168.56.101`), DVWA (*Damn Vulnerable Web App*) e Windows XP Professional (`192.168.56.103`)
-* **Análise de Rede e Tráfego Web:** Nmap, Burp Suite Community Edition (*Proxy* e *Intruder*)
-* **Validação de Vulnerabilidades e Resiliência:** Metasploit Framework (`msfconsole`, *Meterpreter*, scanners auxiliares `ssh_login` e módulos DoS `ms12_020_maxchannelids`), Medusa, Enum4linux / SMBClient
+  * **Alvos de Validação:** Metasploitable 2 (`192.168.56.101`), DVWA (*Damn Vulnerable Web App*), Windows XP Professional (`192.168.56.103`) e Windows 7 Professional (`192.168.56.104`)
+* **Análise de Rede e Tráfego Web:** Nmap, Burp Suite Community Edition (*Proxy* e *Intruder*), Apache2 HTTP Server
+* **Validação de Vulnerabilidades e Resiliência:** Metasploit Framework (`msfconsole`, `msfvenom`, *Meterpreter*, scanners auxiliares `ssh_login` e módulos DoS `ms12_020_maxchannelids`), Medusa, Enum4linux / SMBClient
 * **Documentação Técnica:** Markdown e relatórios estruturados em PDF com evidências visuais, mapeamento MITRE ATT&CK e planos de remediação (*Hardening*)
 
 ---
