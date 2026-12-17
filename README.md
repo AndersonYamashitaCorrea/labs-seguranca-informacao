@@ -20,6 +20,7 @@ Este espaço reúne relatórios estruturados desenvolvidos em ambientes controla
 | **06. Resiliência e DoS em RDP** | RDP (`192.168.56.103:3389`) | Simulação controlada de falha MS12-020 (`RDPWD.SYS`) e plano de *Hardening* | [📄 Relatório MD](./analise-resiliencia-dos-rdp.md) • [📑 Evidências PDF](./analise-resiliencia-dos-rdp.pdf) |
 | **07. Auditoria de Autenticação SSH** | SSH (`192.168.56.101:22`) | Validação de credenciais (`T1021.004`), sessões remotas e *Hardening* OpenSSH | [📄 Relatório MD](./analise-autenticacao-ssh.md) • [📑 Evidências PDF](./analise-autenticacao-ssh.pdf) |
 | **08. Segurança de Endpoint e Conexão Reversa** | HTTP / TCP (`192.168.56.104:4444`) | Entrega de executável, análise de UAC (*MotW*) e controles *AppLocker / EDR* | [📄 Relatório MD](./analise-conexao-reversa-endpoint.md) • [📑 Evidências PDF](./analise-conexao-reversa-endpoint.pdf) |
+| **09. Pós-Exploração e Bypass UAC** | Windows / TCP (`192.168.56.104:2022`) | Migração de processos (`explorer.exe`), contorno de UAC (`bypassuac`) e escalonamento `SYSTEM` | [📄 Relatório MD](pos-exploracao-bypass-uac.md) • [📑 Evidências PDF](pos-exploracao-bypass-uac.pdf) |
 
 ---
 
