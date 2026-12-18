@@ -21,7 +21,7 @@ Este espaço reúne relatórios estruturados desenvolvidos em ambientes controla
 | **07. Auditoria de Autenticação SSH** | SSH (`192.168.56.101:22`) | Validação de credenciais (`T1021.004`), sessões remotas e *Hardening* OpenSSH | [📄 Relatório MD](./analise-autenticacao-ssh.md) • [📑 Evidências PDF](./analise-autenticacao-ssh.pdf) |
 | **08. Segurança de Endpoint e Conexão Reversa** | HTTP / TCP (`192.168.56.104:4444`) | Entrega de executável, análise de UAC (*MotW*) e controles *AppLocker / EDR* | [📄 Relatório MD](./analise-conexao-reversa-endpoint.md) • [📑 Evidências PDF](./analise-conexao-reversa-endpoint.pdf) |
 | **09. Pós-Exploração e Bypass UAC** | Windows / TCP (`192.168.56.104:2022`) | Migração de processos (`explorer.exe`), contorno de UAC (`bypassuac`) e escalonamento `SYSTEM` | [📄 Relatório MD](pos-exploracao-bypass-uac.md) • [📑 Evidências PDF](pos-exploracao-bypass-uac.pdf) |
-| **10. Pós-Exploração, VNC e Exfiltração** | Windows / TCP (192.168.56.104:4545) | Controle visual remoto (TightVNC/Screenshare), keylogger, transferência de arquivos e limpeza de logs (clearev) | 📄 Relatório MD • 📑 Evidências PDF |
+| **10. Pós-Exploração, VNC e Exfiltração** | Windows / TCP (`192.168.56.104:4545`) | Controle visual remoto (`TightVNC` / `screenshare`), *keylogger*, transferência de arquivos e limpeza de logs (`clearev`) | [📄 Relatório MD](./pos-exploracao-vnc-exfiltracao.md) • [📑 Evidências PDF](./pos-exploracao-vnc-exfiltracao.pdf) |
 
 
 ---
