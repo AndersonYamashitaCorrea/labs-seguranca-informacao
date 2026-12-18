@@ -26,13 +26,14 @@ Este espaço reúne relatórios estruturados desenvolvidos em ambientes controla
 
 ---
 
-## 🛠️ Ferramentas e Ambiente Utilizados
+## 🛠 Ferramentas e Ambiente Utilizados
 
 * **Sistemas de Laboratório (VirtualBox — Rede Host-Only):**
   * **Estação de Análise:** Kali Linux (`192.168.56.102`)
   * **Alvos de Validação:** Metasploitable 2 (`192.168.56.101`), DVWA (*Damn Vulnerable Web App*), Windows XP Professional (`192.168.56.103`) e Windows 7 Professional (`192.168.56.104`)
 * **Análise de Rede e Tráfego Web:** Nmap, Burp Suite Community Edition (*Proxy* e *Intruder*), Apache2 HTTP Server
-* **Validação de Vulnerabilidades e Resiliência:** Metasploit Framework (`msfconsole`, `msfvenom`, *Meterpreter*, scanners auxiliares `ssh_login` e módulos DoS `ms12_020_maxchannelids`), Medusa, Enum4linux / SMBClient
+* **Validação de Vulnerabilidades e Resiliência:** Metasploit Framework (`msfconsole`, `msfvenom`, *Meterpreter*, scanners auxiliares `ssh_login`, módulos DoS `ms12_020_maxchannelids` e escalonamento `bypassuac`), Medusa, Enum4linux / SMBClient
+* **Pós-Exploração e Controle Remoto:** TightVNC Viewer (sessão VNC via `screenshare` / injeção de payload), comandos nativos *Meterpreter* (`keyscan_start`, `download`, `upload`, `clearev`)
 * **Documentação Técnica:** Markdown e relatórios estruturados em PDF com evidências visuais, mapeamento MITRE ATT&CK e planos de remediação (*Hardening*)
 
 ---
