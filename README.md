@@ -23,6 +23,8 @@ Este espaço reúne relatórios estruturados desenvolvidos em ambientes controla
 | **09. Pós-Exploração e Bypass UAC** | Windows / TCP (`192.168.56.104:2822`) | Migração de processos (`explorer.exe`), contorno de UAC (`bypassuac`) e escalonamento `SYSTEM` | [📄 Relatório MD](./pos-exploracao-bypass-uac.md) • [📑 Evidências PDF](./pos-exploracao-bypass-uac.pdf) |
 | **10. Pós-Exploração, VNC e Exfiltração** | Windows / TCP (`192.168.56.104:4545`) | Controle visual remoto (TightVNC / `screenshare`), *keylogger*, transferência de arquivos e limpeza de logs (`clearev`) | [📄 Relatório MD](./pos-exploracao-vnc-exfiltracao.md) • [📑 Evidências PDF](./pos-exploracao-vnc-exfiltracao.pdf) |
 | **11. Automação Pós-Exploração e Auditoria Local** | Windows / TCP (`192.168.56.104:4444`) | Automação via *Resource Script* (`meterpreter.rc`), enumeração (`arp_scanner`, `dumplinks`), análise `x86`/`x64` e `local_exploit_suggester` | [📄 Relatório MD](./automacao-pos-exploracao-reconhecimento-local.md) • [📑 Evidências PDF](./automacao-pos-exploracao-reconhecimento-local.pdf) |
+| **12. Simulação de Ransomware (Fernet)** | Python / Windows (`test_files`) | Criptografia simétrica (`cryptography.fernet`), nota de resgate, recuperação de dados e contramedidas | [📄 Relatório MD](./simulacao-ransomware-fernet-python.md) • [📑 Evidências PDF](./simulacao-ransomware-fernet-python.pdf) |
+
 
 ---
 
@@ -35,6 +37,7 @@ Este espaço reúne relatórios estruturados desenvolvidos em ambientes controla
 * **Validação de Vulnerabilidades e Resiliência:** Metasploit Framework (`msfconsole`, `msfvenom`, *Meterpreter*, scanners auxiliares `ssh_login`, módulos DoS `ms12_020_maxchannelids`, auditoria local `local_exploit_suggester` e escalonamento `bypassuac` / `bypassuac_comhijack`), Medusa, Enum4linux / SMBClient
 * **Pós-Exploração, Automação e Controle Remoto:** *Resource Scripts* (`.rc`), módulos `post/windows/gather` (`checkvm`, `enum_applications`, `dumplinks`, `arp_scanner`, `credential_collector`), TightVNC Viewer (sessão VNC via `screenshare` / injeção de payload), comandos nativos *Meterpreter* (`migrate`, `keyscan_start`, `download`, `upload`, `clearev`)
 * **Documentação Técnica:** Markdown e relatórios estruturados em PDF com evidências visuais, mapeamento MITRE ATT&CK e planos de remediação (*Hardening*)
+* **Desenvolvimento e Simulação de Malware (Ambiente Isolado):** Windows (PowerShell), Visual Studio Code (VS Code), Python 3 (`cryptography.fernet`)
 
 ---
 
