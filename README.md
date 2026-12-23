@@ -37,7 +37,7 @@ Este espaço reúne relatórios estruturados desenvolvidos em ambientes controla
 * **Validação de Vulnerabilidades e Resiliência:** Metasploit Framework (`msfconsole`, `msfvenom`, *Meterpreter*, scanners auxiliares `ssh_login`, módulos DoS `ms12_020_maxchannelids`, auditoria local `local_exploit_suggester` e escalonamento `bypassuac` / `bypassuac_comhijack`), Medusa, Enum4linux / SMBClient
 * **Pós-Exploração, Automação e Controle Remoto:** *Resource Scripts* (`.rc`), módulos `post/windows/gather` (`checkvm`, `enum_applications`, `dumplinks`, `arp_scanner`, `credential_collector`), TightVNC Viewer (sessão VNC via `screenshare` / injeção de payload), comandos nativos *Meterpreter* (`migrate`, `keyscan_start`, `download`, `upload`, `clearev`)
 * **Documentação Técnica:** Markdown e relatórios estruturados em PDF com evidências visuais, mapeamento MITRE ATT&CK e planos de remediação (*Hardening*)
-* **Desenvolvimento e Simulação de Malware (Ambiente Isolado):** Windows (PowerShell), Visual Studio Code (VS Code), Python 3 (`cryptography.fernet`)
+* **Desenvolvimento e Simulação de Malware (Ambiente Isolado):** Windows (PowerShell), Visual Studio Code (VS Code), Python 3 (`cryptography.fernet`, `pynput`, `smtplib`)
 
 ---
 
