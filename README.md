@@ -24,6 +24,9 @@ Este espaço reúne relatórios estruturados desenvolvidos em ambientes controla
 | **10. Pós-Exploração, VNC e Exfiltração** | Windows / TCP (`192.168.56.104:4545`) | Controle visual remoto (TightVNC / `screenshare`), *keylogger*, transferência de arquivos e limpeza de logs (`clearev`) | [📄 Relatório MD](./pos-exploracao-vnc-exfiltracao.md) • [📑 Evidências PDF](./pos-exploracao-vnc-exfiltracao.pdf) |
 | **11. Automação Pós-Exploração e Auditoria Local** | Windows / TCP (`192.168.56.104:4444`) | Automação via *Resource Script* (`meterpreter.rc`), enumeração (`arp_scanner`, `dumplinks`), análise `x86`/`x64` e `local_exploit_suggester` | [📄 Relatório MD](./automacao-pos-exploracao-reconhecimento-local.md) • [📑 Evidências PDF](./automacao-pos-exploracao-reconhecimento-local.pdf) |
 | **12. Simulação de Ransomware (Fernet)** | Python / Windows (`test_files`) | Criptografia simétrica (`cryptography.fernet`), nota de resgate, recuperação de dados e contramedidas | [📄 Relatório MD](./simulacao-ransomware-fernet-python.md) • [📑 Evidências PDF](./simulacao-ransomware-fernet-python.pdf) |
+| **13. Keylogger Furtivo Local** | Python / Windows (`.pyw`) | Captura de teclas (`pynput`), filtragem de modificadores e gravação silenciosa em `log.txt` | [📄 Relatório MD](./simulacao-keylogger-local-pyw.md) • [📑 Evidências PDF](./simulacao-keylogger-local-pyw.pdf) |
+| **14. Keylogger com Exfiltração SMTP** | Python / SMTP (`smtplib`) | Captura periódica de teclas em segundo plano e envio automatizado via e-mail | [📄 Relatório MD](./simulacao-keylogger-email-python.md) • [📑 Evidências PDF](./simulacao-keylogger-email-python.pdf) |
+
 
 
 ---
